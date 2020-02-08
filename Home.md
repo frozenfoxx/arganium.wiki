@@ -1,1 +1,1 @@
-Welcome to the arganium wiki!
+Welcome to the Arganium wiki.  This is an up-to-date repository of knowledge for everything Arganium from development to gameplay.
