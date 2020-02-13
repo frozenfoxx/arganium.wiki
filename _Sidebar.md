@@ -1,4 +1,5 @@
 # Components
+
 * [Assets](https://github.com/frozenfoxx/arganium/wiki/Assets)
 * [Challenges](https://github.com/frozenfoxx/arganium/wiki/Challenges)
 * [Finishscripts](https://github.com/frozenfoxx/arganium/wiki/Finishscripts)
@@ -11,7 +12,9 @@
 * [Spawning Monsters](https://github.com/frozenfoxx/arganium/wiki/Spawning-Monsters)
 
 # Design
+
 * [Gameplay](https://github.com/frozenfoxx/arganium/wiki/Gameplay)
 
 # Development
+
 * [Development Environment](https://github.com/frozenfoxx/arganium/wiki/Development-Environment)
